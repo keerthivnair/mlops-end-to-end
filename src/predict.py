@@ -9,4 +9,4 @@ def predict(features):
 
 if __name__ == "__main__":
     # Sepal length, sepal width, petal length, petal width (cm)
-    print("Predicted class index:", predict([5.1, 3.5, 1.4, 0.2]))
+    print("Predicted class index (0 = setosa):", predict([5.1, 3.5, 1.4, 0.2]))
